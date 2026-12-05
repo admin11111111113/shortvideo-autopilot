@@ -1,0 +1,44 @@
+{
+  "slots_msk": ["13:00", "19:00"],
+  "keep_ahead_days": 10,
+  "keep_ahead_items": 4,
+  "max_builds_per_run": 10,
+  "run_max_min": 240,
+
+  "platforms": ["youtube", "tiktok", "facebook"],
+  "youtube_ahead_days": 14,
+  "youtube_max_per_run": 10,
+  "youtube_per_day": 1,
+  "tiktok_ahead_days": 9.8,
+  "vk_ahead_days": 30,
+  "facebook_ahead_days": 25,
+
+  "youtube_channel": "UCxxxxxxxxxxxxxxxxxxxxxx",
+  "youtube_handle": "@your_channel_handle",
+  "yt_pin_off": true,
+  "vk_group_name": "Your VK community name",
+  "dzen_channel": "your_dzen_channel_id",
+  "dzen_off": true,
+  "dzen_backlog": [],
+
+  "niche": "необычные факты о животных, природе, космосе и странностях человеческого тела",
+  "content_plan": false,
+
+  "lite_dir": "C:\\path\\to\\video_engine_lite",
+  "video_dir": "C:\\path\\to\\output\\videos",
+  "history": "C:\\path\\to\\output\\history.md",
+  "fonts_dir": "C:\\path\\to\\fonts",
+
+  "chrome": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "chrome_profile": "C:\\path\\to\\autopilot_chrome_profile",
+  "cdp_port": 9334,
+
+  "groq_api_keys": ["YOUR_GROQ_API_KEY"],
+  "telegram_bot_token": "",
+  "telegram_chat_id": "",
+
+  "analysis_json": "",
+  "stats_json": "",
+  "script_lab_dir": "",
+  "tabs_module_dir": ""
+}

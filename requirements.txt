@@ -1,0 +1,4 @@
+playwright>=1.45
+yt-dlp>=2024.1.0
+# External tools (not pip): ffmpeg + ffprobe on PATH, Google Chrome.
+# The video engine (VideoRils Lite, app.py + promo_badge.py) is a separate commercial app and is NOT included.
